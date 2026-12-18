@@ -1,5 +1,6 @@
 PROFILE LINKEDIN
 www.linkedin.com/in/nur-aisyah-binti-md-yusof-a139a0445
+My name is Nur Aisyah Binti Md Yusof, I am a student of UTM enrolled in SECRH program.
 I am a Computer Science student at Universiti Teknologi Malaysia (UTM) with a strong interest in cybersecurity, digital forensics and cloud computing.
 I am passionate about exploring technology, developing technical skills and understanding how computing systems work. 
 Throughout my academic journey, I have gained foundational knowledge in programming, database management, computer networks and computer systems.
